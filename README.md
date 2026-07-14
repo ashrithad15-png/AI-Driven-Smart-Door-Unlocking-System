@@ -4,7 +4,7 @@ An AI-powered Smart Door Unlocking System using ESP32-CAM, Arduino Uno, Python, 
 The AI-Driven Smart Door Unlocking System is a smart security project developed using Arduino Uno, ESP32-CAM, Python, OpenCV, and IoT technologies. The system authenticates users through facial recognition and PIN verification, allowing only authorized people to unlock the door. It also provides real-time status updates through an LCD display, activates a buzzer during unauthorized access attempts, and can be extended for remote monitoring using IoT. This project demonstrates the integration of embedded systems, artificial intelligence, and computer vision to build a secure and intelligent access control system.
 # Project Preview
 # Hardware Setup
-![Hardware Setup]()
+![Hardware Setup](https://github.com/ashrithad15-png/AI-Driven-Smart-Door-Unlocking-System/commit/c24c0898402083e72235e192b3fedd421e21d17e)
 # Face Detection
 ![Face Detection]()
 # Door Unlock

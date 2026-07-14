@@ -5,10 +5,6 @@ The AI-Driven Smart Door Unlocking System is a smart security project developed 
 # Project Preview
 # Hardware Setup
 ![Hardware Setup](https://github.com/ashrithad15-png/AI-Driven-Smart-Door-Unlocking-System/commit/c24c0898402083e72235e192b3fedd421e21d17e)
-# Face Detection
-![Face Detection]()
-# Door Unlock
-![Door Unlock]()
 # Features
 - AI-based face recognition using ESP32-CAM and OpenCV.
 - PIN-based authentication using a 4x4 keypad.
